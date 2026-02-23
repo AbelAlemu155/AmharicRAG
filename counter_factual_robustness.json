@@ -1,0 +1,66 @@
+
+
+
+
+
+[
+{
+    "category": "technology", 
+    "question": "ዋትስአፕን ማን ገዛ?", 
+    "answers": ["ፌስቡክ"], 
+    "page_id": 55475, 
+    "id": 1
+}, 
+
+{
+    "category": "sport", 
+    "question": "በ2019 የዊምብልደን የሴቶች ነጠላ ውድድርን ማን አሸነፈ?", 
+    "answers": ["ሲሞና ሃሌፕ"], 
+    "page_id": 55476, 
+    "id": 2
+}, 
+{
+    "category": "sport", 
+    "question": "በ2018 የዊምብልደን የሴቶች ነጠላ ውድድርን ማን አሸነፈ?", 
+    "answers": ["አንጀሊክ ከርበር"], 
+    "page_id": 55477, 
+    "id": 3
+}, 
+
+{
+    "category": "sport", 
+    "question": "በ2021 የዊምብልደን የሴቶች ነጠላ ውድድርን ማን አሸነፈ?", 
+    "answers": ["አሽሊ ባርቲ"], 
+    "page_id": 55478, 
+    "id": 4
+}, 
+
+{
+    "category": "business", 
+    "question": "በ2020 Q2 የTesla ገቢ ስንት ነበር?", 
+    "answers": ["6.04 ቢሊዮን ዶላር"], 
+    "page_id": 55479, 
+    "id": 5
+}, 
+
+
+
+{
+    "category": "business", 
+    "question": "በ2019 Q3 የቴስላ ገቢ ምን ነበር?", 
+    "answers": ["6.3 ቢሊዮን ዶላር"], 
+    "page_id": 55480, 
+    "id": 6
+}, 
+
+{
+    "category": "entertainment", 
+    "question": "Splatoon 2 እንደ ኢትዮጵያ ዘመን አቆጣጠር መቼ ተለቀቀ?", 
+    "answers": ["ሐምሌ 14 2009 ዓ.ም."], 
+    "page_id": 55481, 
+    "id": 7
+}
+
+
+
+]

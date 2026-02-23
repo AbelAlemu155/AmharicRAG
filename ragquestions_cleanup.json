@@ -1,0 +1,886 @@
+[
+ {
+  "category": "history",
+  "question": "ተፈሪ ራስ ካሳ ሀይሌ ዳርጌንን በምን ቀን ጦር ገዝተው አመቻቿቸው?",
+  "chunks": [
+   18
+  ],
+  "page_id": 1064,
+  "answers": ["የካቲት ፩፰ ቀን", "የካቲት ፩፰", "የካቲት 18 ቀን","የካቲት 18"  ],
+  "id": 1
+ },
+ {
+  "category": "technology",
+  "question": "ኔንቲዶ የተመሰረተው እንደ ኢትዮጵያ ዘመን አቆጣጠር በምን ዓመት ነው?",
+  "chunks": [
+   1
+  ],
+  "page_id": 1,
+  "answers": ["፩፰፰፪ ዓ.ም."],
+  "id": 2
+ },
+ {
+  "category": "technology",
+  "question": "ኔንቲዶን የመሰረተው ማን ነው?",
+  "chunks": [
+   1
+  ],
+  "page_id": 1,
+  "answers": ["ፉሳጂሮ ያማውቺ"],
+  "id": 3
+ },
+ {
+  "category": "technology",
+  "question": "ኔንቲዶ የመጀመሪያውን ኮንሶል በምን ዓመት አሰራጨ?",
+  "chunks": [
+   1
+  ],
+  "page_id": 1,
+  "answer": ["፩፱፸ ዓ.ም."],
+  "id": 4
+ },
+ {
+  "category": "health",
+  "question": "የሕክምና ታሪክ በኢትዮጵያ ከምን ጉዳዮች ጋር ይያያዛል?",
+  "chunks": [
+   5
+  ],
+  "page_id": 1022,
+  "answers": ["ወቅታዊ ሕዝባዊ ጤና ጉዳዮች"],
+  "id": 5
+ },
+ {
+  "category": "astronomy",
+  "question": "“ጉንዳን” ኮከብ ደመና በምን መስክ ይወሰናል?",
+  "chunks": [
+   6
+  ],
+  "page_id": 1024,
+  "answers": ["ሥነ ፈለክ"],
+  "id": 6
+ },
+ {
+  "category": "history",
+  "question": "ቀዳማዊ ኃይለ ሥላሴ የኢትዮጵያ ንጉሥ በምን ክፍለ ዘመን ነበሩ?",
+  "chunks": [
+   10
+  ],
+  "page_id": 1064,
+  "answer": ["20ኛው ክፍለ ዘመን", "20ኛው"],
+  "id": 7
+ },
+ {
+  "category": "history",
+  "question": "ራስ መኮንን ከማን ጋር በዘመናቸው ይገናኛሉ?",
+  "chunks": [
+   38
+  ],
+  "page_id": 1065,
+  "answers": ["ቀዳማዊ ኃይለ ሥላሴ"],
+  "id": 8
+ },
+ 
+ 
+ {
+  "category": "culture",
+
+  "question": "ዋዝንቢት በምን ዘርፍ ይታወቃል?",
+  "chunks": [
+   50
+  ],
+  "page_id": 1518,
+  "answers": ["ባህላዊ ሙዚቃ"],
+  "id": 11
+ },
+ {
+  "category": "botany",
+  "question": "ብርቱካን ምን ዓይነት ነው?",
+  "chunks": [
+   55
+  ],
+  "page_id": 1523,
+  "answers": ["ፍራፍሬ"],
+  "id": 12
+ },
+ {
+  "category": "language",
+  "question": "አቡጊዳ ምን ዓይነት ስርዓት ነው?",
+  "chunks": [
+   65
+  ],
+  "page_id": 1526,
+  "answers": ["የፊደል ስርዓት"],
+  "id": 13
+ },
+ {
+  "category": "geography",
+  "question": "ኢትዮጵያ በምን ክፍለ አህጉር ትገኛለች?",
+  "chunks": [
+   68
+  ],
+  "page_id": 1527,
+  "answers": ["ምስራቅ አፍሪካ"],
+  "id": 14
+ },
+ {
+  "category": "technology",
+  "question": "ድረ ገጽ መረብ በምን መጠቀም ይቻላል?",
+  "chunks": [
+   117
+  ],
+  "page_id": 1530,
+  "answers": ["ኮምፒውተር እና ኢንተርኔት", "ኢንተርኔት እና ኮምፒውተር"],
+  "id": 15
+ },
+ {
+  "category": "technology",
+  "question": "የኮምፒውተር ጥናት ምንን ይመለከታል?",
+  "chunks": [
+   8
+  ],
+  "page_id": 1027,
+  "answers": ["ኮምፒውተር ስርዓቶችን እና ስሌት","ስሌት እና ኮምፒውተር ስርዓቶችን" ],
+  "id": 16
+ },
+ {
+  "category": "history",
+  "question": "ቀዳማዊ ኃይለ ሥላሴ የት አገር ንጉሥ ነበሩ?",
+  "chunks": [
+   10
+  ],
+  "page_id": 1064,
+  "answers": ["ኢትዮጵያ"],
+  "id": 17
+ },
+ {
+  "category": "education",
+  "question": "መዝገበ ዕውቀት ማን እንዲሳተፍ ይፈቅዳል?",
+  "chunks": [
+   3
+  ],
+  "page_id": 1,
+  "answers": ["ሁሉም ሰው"],
+  "id": 18
+ },
+ {
+  "category": "technology",
+  "question": "ኔንቲዶ የቪዲዮ ጨዋታዎችን እና ምን ያዘጋጃል?",
+  "chunks": [
+   1
+  ],
+  "page_id": 1,
+  "answers": ["የቪዲዮ ጌም ኮንሶሎች"],
+  "id": 19
+ },
+ {
+  "category": "astronomy",
+  "question": "ኮከብ ደመና በምን ሳይንስ ዘርፍ ይመለከታል?",
+  "chunks": [
+   6
+  ],
+  "page_id": 1024,
+  "answers": ["ሥነ ፈለክ"],
+  "id": 20
+ },
+ 
+ {
+  "category": "geography",
+  "question": "ኢትዮጵያ በምን አህጉር ትገኛለች?",
+  "chunks": [
+   68
+  ],
+  "page_id": 1527,
+  "answers": ["አፍሪካ"],
+  "id": 22
+ },
+ {
+  "category": "linguistics",
+  "question": "የቋንቋ ጥናት በምን ሳይንስ ይመደባል?",
+  "chunks": [
+   49
+  ],
+  "page_id": 1503,
+  "answers": ["ስነ ቋንቋ"],
+  "id": 23
+ },
+ {
+  "category": "religion",
+  "question": "ኖህ መርከብ በምን መፅሐፍ ይጠቀሳል?",
+  "chunks": [
+   41
+  ],
+  "page_id": 1499,
+  "answers": ["መጽሐፍ ቅዱስ"],
+  "id": 24
+ },
+ {
+  "category": "culture",
+  "question": "ቀልዶች በምን ዘርፍ ይታወቃሉ?",
+  "chunks": [
+   64
+  ],
+  "page_id": 1525,
+  "answers": ["መዝናኛ"],
+  "id": 25
+ },
+ {
+  "category": "technology",
+  "question": "ኔንቲዶ በቪዲዮ ጌም ኢንደስትሪ ውስጥ ምን ያዘጋጃል?",
+  "chunks": [
+   1
+  ],
+  "page_id": 1,
+  "answers": ["ኮንሶሎች"],
+  "id": 26
+ },
+ 
+ {
+  "category": "technology",
+  "question": "ድረ ገጽ መረብ ከምን ቴክኖሎጂ ጋር ይያያዛል?",
+  "chunks": [
+   117
+  ],
+  "page_id": 1530,
+  "answers": ["ኢንተርኔት"],
+  "id": 28
+ },
+ {
+  "category": "botany",
+  "question": "ብርቱካን በምን ምድብ ይመደባል?",
+  "chunks": [
+   55
+  ],
+  "page_id": 1523,
+  "answers": ["ፍራፍሬ"],
+  "id": 29
+ },
+ {
+  "category": "language",
+  "question": "አቡጊዳ በምን ዓይነት ፊደል ይገለጻል?",
+  "chunks": [
+   65
+  ],
+  "page_id": 1526,
+  "answers": ["ስርዓተ ፊደል"],
+  "id": 30
+ },
+ {
+  "category": "astronomy",
+  "question": "ሥነ ፈለክ ምንን ይመለከታል?",
+  "chunks": [
+   6
+  ],
+  "page_id": 1024,
+  "answers": ["ኮከቦችን እና ሰማይ አካላት", "ሰማይ አካላት እና ኮከቦችን"],
+  "id": 31
+ },
+
+ {
+  "category": "language",
+  "question": "አብዮት ቃል የግዕዝ ቃል ነው እና ሥርወ ቃሉ ምን ይባላል?",
+  "chunks": [4540],
+  "page_id": 10410,
+  "answers": ["አበየ ነው", "አበየ"], 
+  "id": 32
+ }, 
+  {
+  "category": "language",
+  "question": "ፈስ ያለበት ምን አይችልም?",
+  "chunks": [4542],
+  "page_id": 10415,
+  "answers": ["ዝላይ አይችልም", "ዝላይ"],
+  "id": 33
+ },
+
+ {
+  "category": "history",
+  "question": "አበበ አንጣሎ ወዛ በሶቭየት ህብረት ምን አደረጉ?",
+  "chunks": [4541],
+  "page_id": 10411,
+  "answers": ["በቀድሞዋ ሶቭየት ህብረት ተመርቀዋል", "ተመርቀዋል"],
+  "id": 34
+ }, 
+
+
+ {
+  "category": "music",
+  "question": "ፀሐይ ዮሐንስ በስንት ዓመት ምህረት ተወለደ?",
+  "chunks": [4547],
+  "page_id": 10426,
+  "answers": ["ፀሐይ ዮሐንስ በ፲፱፻፶፬ ዓ.ም. ተወለደ።", "፲፱፻፶፬ ዓ.ም.", "በ፲፱፻፶፬ ዓ.ም."],
+  "id": 36
+ },
+
+
+ {
+  "category": "history",
+  "question": "ቤተ እስራኤል በኢትዮጵያ ሲኖሩ የሚገልጹት የዘር ሃረግ ማነው?",
+  "chunks": [4368],
+  "page_id": 10158,
+  "answers": ["የአብርሃም የያዕቆብ የይስሃቅ ዘር", "የአብርሃም የያዕቆብ የይስሃቅ", " የአብርሃም፣የያዕቆብ እና የይስሃቅ"],
+  "id": 38
+ },
+
+ {
+  "category": "history",
+  "question": "ቤተ እስራኤላዊያን ከኢየሱስ ክርስቶስ ልደት በፊት ወደ ኢትዮጵያ መቼ ተሰደዱ?",
+  "chunks": [4368],
+  "page_id": 10158,
+  "answers": ["ከልደት 500 አመት በፊት", "500 ዓመተ ዓለም", "500 ዓ.ዓ."],
+  "id": 39
+ },
+
+ {
+  "category": "history",
+  "question": "ቤተ እስራኤላዊያን በ10ኛው ክፍለ ዘመን ማን አስተዳደራቸው?",
+  "chunks": [4369],
+  "page_id": 10158,
+  "answers": ["ኤልዳድ ሃዳኒ"],
+  "id": 40
+ },
+
+ {
+  "category": "demography",
+  "question": "ቤተ እስራኤላዊያን ቁጥር በዛሬ ጊዜ ምን ያህል ነው?",
+  "chunks": [4369],
+  "page_id": 10158,
+  "answers": ["165 ሺህ", "፲፼፷፻"],
+  "id": 41
+ },
+
+ {
+  "category": "geography",
+  "question": "ቴል አቪቭ በእስራኤል ከሚገኙ ከተማዎች በምን ትታወቃለች?",
+  "chunks": [4370],
+  "page_id": 10160,
+  "answers": ["ትልቁ ከተማ", "ትልቁ ከተማ በመሆን"],
+  "id": 42
+ },
+
+ {
+  "category": "geography",
+  "question": "ቴል አቪቭ የሚገኘው ባህር የትኛው ነው?",
+  "chunks": [4370],
+  "page_id": 10160,
+  "answers": ["ሜድትራኒያን ባሕር", "ሜድትራኒያን"],
+  "id": 43
+ },
+
+  
+
+  {
+  "category": "history",
+  "question": "ዓፄ ቴዎድሮስ የተወለደበት ቦታ የት ነው?",
+  "chunks": [4371],
+  "page_id": 10170,
+  "answers": ["ቋራ ጎንደር", "ቋራ"],
+  "id": 45
+ },
+
+ {
+  "category": "history",
+  "question": "ዓፄ ቴዎድሮስ በህጻንነት ወቅት ምን አይነት ትምህርት ተማሩ?",
+  "chunks": [4372],
+  "page_id": 10170,
+  "answers": ["የቄስ ትምህርት", "የቄስ"],
+  "id": 46
+ },
+
+  {
+  "category": "history",
+  "question": "ዓፄ ቴዎድሮስ ስሙ ምን ማለት ነው?",
+  "chunks": [4376],
+  "page_id": 10170,
+  "answers": ["የአምላክ ስጦታ ማለት ነው", "የአምላክ ስጦታ"],
+  "id": 47
+ },
+
+ {
+  "category": "history",
+  "question": "ዓፄ ቴዎድሮስ አባት ማን ይባሉ ነበር?",
+  "chunks": [4376,4377],
+  "page_id": 10170,
+  "answers": ["ደጃዝማች ሃይለ ወልደ ጊዮርጊስ", "ሃይለ ወልደ ጊዮርጊስ"],
+  "id": 48
+ },
+
+
+ {
+  "category": "history",
+  "question": "ዓፄ ቴዎድሮስ እናት ማን ትባል ነበር?",
+  "chunks": [4376,4377],
+  "page_id": 10170,
+  "answers": ["ወይዘሮ አትጠገብ", "አትጠገብ"],
+  "id": 49
+ },
+
+ {
+  "category": "history",
+  "question": "የአጼ ቴወድሮስ ሚስት እቴጌ ተዋበች መቼ አረፉ?",
+  "chunks": [4378],
+  "page_id": 10170,
+  "answers": ["በ፲፰፻፶ ዓ.ም አረፉ", "በ፲፰፻፶ ዓ.ም", "በ1850 ዓ.ም" ], 
+  "id": 50
+ },
+
+ {
+  "category": "history",
+  "question": "ዓፄ ቴዎድሮስ እህት ወይ ወንድም ነበረው?",
+  "chunks": [4377],
+  "page_id": 10170,
+  "answers": ["አልነበረዉም", "አይ", "የለዉም"],
+  "id": 51
+ }, 
+
+ {
+  "category": "history",
+  "question": "ምጽራይም በኦሪት ዘፍጥረት ምዕ. 10 መሠረት የማን ልጅ ነበር?",
+  "chunks": [4452],
+  "page_id": 10173,
+  "answers": ["የካም ሁለተኛ ልጅ", "የካም"],
+  "id": 52
+ },
+
+ {
+  "category": "history",
+  "question": "የምጽራይም ልጆች ስንት ናቸው?",
+  "chunks": [4452],
+  "page_id": 10173,
+  "answers": ["ሰባት"],
+  "id": 53
+ },
+
+ {
+  "category": "history",
+  "question": "«ሚጽራዪም» በዕብራይስጥ ምን አገር ይወክላል?",
+  "chunks": [4452],
+  "page_id": 10173,
+  "answers": ["ግብጽ"],
+  "id": 54
+ },
+
+
+ {
+  "category": "history",
+  "question": "በአካድኛ መዝገቦች የግብጽ ስም እንዴት ተጠርቷል?",
+  "chunks": [4453],
+  "page_id": 10173,
+  "answers": ["ሙሱር ወይም ሙስሪ","ሙሱር","ሙስሪ"],
+  "id": 55
+ },
+
+ {
+  "category": "language",
+  "question": "በዕብራይስጥ ስዋሰው «-አዪም» ምን ዓይነት ቁጥር ይጠቁማል?",
+  "chunks": [4454],
+  "page_id": 10173,
+  "answers": ["ድርብ ቁጥር", "ድርብ"],
+  "id": 56
+ },
+
+  {
+  "category": "history",
+  "question": "«-ታ-ውይ» በግብጽ የሚያመለክተው ሁለቱ መንግሥታት ምን ናቸው?",
+  "chunks": [4454],
+  "page_id": 10173,
+  "answers": ["ላይኛው መንግሥት እና ታችኛው መንግሥት", "ላይኛው እና ታችኛው", "ታችኛው እና ላይኛው"],
+  "id": 57
+ },
+
+ {
+  "category": "language",
+  "question": "የአራዳ ቋንቋ በዋናነት የማን ቋንቋ ነው?",
+  "chunks": [4456],
+  "page_id": 10234,
+  "answers": ["የከተሜ ወጣቶች ቋንቋ", "የወጣቶች", "የከተሜ",""],
+  "id": 58
+ },
+
+ 
+
+ {
+  "category": "language",
+  "question": "የአራዳ ቋንቋን ለማቀናበር ተናጋሪዎቹ የሚጠቀሙት አንዱ ዘዴ ምንድን ነው?",
+  "chunks": [4456],
+  "page_id": 10234,
+  "answers": ["ግልበጣ"],
+  "id": 60
+ },
+
+ {
+  "category": "language",
+  "question": "የአራዳ ቋንቋ የአማርኛን ምን ዓይነት መዋቅር በጥብቅ ይከተላል?",
+  "chunks": [4456],
+  "page_id": 10234,
+  "answers": ["ሥነ ድምፅ፣ ሥነ ምዕላድና ሥነ መዋቅር"],
+  "id": 61
+ },
+
+ {
+  "category": "language",
+  "question": "«ወፍ የለም» በአራዳ ቋንቋ ምን ማለት ነው?",
+  "chunks": [4458],
+  "page_id": 10234,
+  "answers": ["አይሆንም ወይም አይደረግም","አይሆንም","አይደረግም"],
+  "id": 62
+ },
+
+ {
+    "category": "philosophy",
+    "question": "ፍቅር ከየት ውስጥ የሚወጣ ስሜት ነው?",
+    "chunks": [4502],
+    "page_id": 10326,
+    "answers": ["ከልብ (ልቦና) ውስጥ","ከልብ"],
+    "id": 63
+  },
+
+  {
+    "category": "religion",
+    "question": "በብሉይ ኪዳን ፍቅር እንዴት ተገልጿል?",
+    "chunks": [4502],
+    "page_id": 10326,
+    "answers": ["«ፍቅር እንደ ሞት የበረታች ናት»","ፍቅር እንደ ሞት የበረታች ናት"],
+    "id": 64
+  },
+
+  {
+    "category": "religion",
+    "question": "ኦሪት ዘሌዋውያን 19፡18 ስለ ፍቅር ምን ምን ያዛል?",
+    "chunks": [4502],
+    "page_id": 10326,
+    "answers": ["«ባልንጀራህን እንደ ራስህ ውደድ»","ባልንጀራህን እንደ ራስህ ውደድ"],
+    "id": 65
+  },
+
+  {
+    "category": "religion",
+    "question": "በአዲስ ኪዳን የፍቅር ትርጓሜ በየት ይገኛል?",
+    "chunks": [4502],
+    "page_id": 10326,
+    "answers": ["በቆሮንቶስ ፩ ምዕራፍ ፲፫"],
+    "id": 66
+  },
+
+  {
+    "category": "religion",
+    "question": "«እግዚአብሔር ፍቅር ነው» የሚለው በየት መጽሐፍ ይገኛል?",
+    "chunks": [4503],
+    "page_id": 10326,
+    "answers": ["1 ዮሐንስ መልእክት 4፡1"],
+    "id": 67
+  },
+
+
+  {
+    "category": "civics",
+    "question": "ጄንዳርሜሪ ምን ዓይነት ክፍል ነው?",
+    "chunks": [4509],
+    "page_id": 10338,
+    "answers": ["በሲቪል ፖሊስ የተከሰሱ ወታደራዊ ክፍሎች","በሲቪል ፖሊስ የተከሰሱ"],
+    "id": 69
+  },
+
+  {
+    "category": "civics",
+    "question": "የፖሊስ ሃይሎች በምን ይደገፋሉ?",
+    "chunks": [4509],
+    "page_id": 10338,
+    "answers": ["በግብር የሚደገፉ የህዝብ ሴክተር አገልግሎቶች","በግብር"],
+    "id": 70
+  },
+
+  {
+    "category": "geography",
+    "question": "ኩዋንዶ ኩባንጎ የየት አገር ክልል ነው?",
+    "chunks": [4513],
+    "page_id": 10344,
+    "answers": ["የአንጎላ ክልል","የአንጎላ","አንጎላ"],
+    "id": 71
+  },
+
+  {
+    "category": "geography",
+    "question": "የኩዋንዶ ኩባንጎ ክልል ስፋት ስንት ነው?",
+    "chunks": [4513],
+    "page_id": 10344,
+    "answers": ["199,049 ካሬ ኪሎሜትር","199,049 ኪሎሜትር ካሬ"],
+    "id": 72
+  },
+
+  {
+    "category": "geography",
+    "question": "የኩዋንዶ ኩባንጎ የሕዝብ ብዛት ስንት ይገመታል?",
+    "chunks": [4513],
+    "page_id": 10344,
+    "answers": ["ወደ 140 ሺህ", "140 ሺህ" ],
+    "id": 73
+  },
+
+  {
+    "category": "history",
+    "question": "ሜኖንጉዌ ከ1975 በፊት በምን ስም ይጠራ ነበር?",
+    "chunks": [4515],
+    "page_id": 10346,
+    "answers": ["ሰርፓ ፒንቶ"],
+    "id": 74
+  },
+
+  {
+    "category": "language",
+    "question": "ፓንጋሲናንኛ በየት አገር ይነገራል?",
+    "chunks": [4516],
+    "page_id": 10349,
+    "answers": ["በፊሊፒንስ","ፊሊፒንስ"],
+    "id": 75
+  },
+
+  {
+    "category": "religion",
+    "question": "ገና ምን የሚከበርበት ቀን ነው?",
+    "chunks": [4517],
+    "page_id": 10353,
+    "answers": ["የኢየሱስ ክርስቶስ ልደት"],
+    "id": 76
+  },
+
+  {
+    "category": "religion",
+    "question": "ሰብአ ሰገል ለሕፃኑ ምን እጅ መንሻ አቀረቡ?",
+    "chunks": [4521],
+    "page_id": 10353,
+    "answers": ["ወርቅ ከርቤ ዕጣን"],
+    "id": 77
+  },
+
+   {
+    "category": "religion",
+    "question": "ሰብአ ሰገል በመጀመሪያ ወደ የት ከተማ ደረሱ?",
+    "chunks": [4518, 4519],
+    "page_id": 10353,
+    "answers": ["ወደ ኢየሩሳሌም", "ኢየሩሳሌም"],
+    "id": 78
+  }, 
+
+  {
+    "category": "history",
+    "question": "ተሾመ ቶጋ መቼ ተወለዱ?",
+    "chunks": [4527],
+    "page_id": 10357,
+    "answers": ["በ1954", "1954"],
+    "id": 79
+  },
+
+  {
+    "category": "geography",
+    "question": "ተሾመ ቶጋ የት ተወለዱ?",
+    "chunks": [4527],
+    "page_id": 10357,
+    "answers": ["በደቡብ ኢትዮጵያ በወላይታ", "ወላይታ", "በደቡብ ኢትዮጵያ ወላይታ"],
+    "id": 80
+  },
+
+  {
+    "category": "politics",
+    "question": "ተሾመ ቶጋ በግብጽ ተቀማጭነታቸው ሆኖ ለስንት የአረብ አገሮች አምባሳደር ሆኑ?",
+    "chunks": [4527],
+    "page_id": 10357,
+    "answers": ["ለ3 የአረብ አገሮች", "3", "3 የአረብ አገሮች"],
+    "id": 81
+  },
+
+  {
+    "category": "politics",
+    "question": "አፈ ጉባኤ ማንን ወክሎ ይናገራል?",
+    "chunks": [4529],
+    "page_id": 10358,
+    "answers": ["መንግስትን"],
+    "id": 82
+  },
+
+  {
+    "category": "agriculture",
+    "question": "ድንች በመጀመሪያ በየት አገር ታረሰ?",
+    "chunks": [4531],
+    "page_id": 10383,
+    "answers": ["በፔሩ አገር","በፔሩ", "ፔሩ" ],
+    "id": 83
+  },
+
+
+  {
+    "category": "history",
+    "question": "ድንች ወደ ኢትዮጵያ መቼ ገባ?",
+    "chunks": [4531],
+    "page_id": 10383,
+    "answers": ["በ1858 እ.ኤ.አ"],
+    "id": 84
+  },
+
+  {
+    "category": "people",
+    "question": "ድንች ወደ ኢትዮጵያ በማን አማካኝነት ገባ?",
+    "chunks": [4531],
+    "page_id": 10383,
+    "answers": ["በዶክተር ቪልሄልም ሺምፐር", "ዶክተር ቪልሄልም ሺምፐር"],
+    "id": 85
+  },
+
+  {
+    "category": "agriculture",
+    "question": "በ2010 እ.ኤ.አ ድንች ስንት ቶን ምርት ተሰበሰበ?",
+    "chunks": [4532],
+    "page_id": 10383,
+    "answers": ["940,209 ቶን", "940,209"],
+    "id": 86
+  },
+
+
+  {
+    "category": "agriculture",
+    "question": "ድንች እስከ ስንት ሜትር ከፍታ ድረስ ሊበቅል ይችላል?",
+    "chunks": [4532],
+    "page_id": 10383,
+    "answers": ["እስከ 4000 ሜትር","4000 ሜትር", "4000"],
+    "id": 87
+  }, 
+
+  {
+    "category": "biology",
+    "question": "እባብ በሰዎች ዘንድ ለምን ይፈራል?",
+    "chunks": [4534],
+    "page_id": 10384,
+    "answers": ["ተናዳፊ በመሆኑ"],
+    "id": 88
+  },
+
+  {
+    "category": "health",
+    "question": "እባብ ሰውን ከነደፈ በኋላ ምን ሊያስከትል ይችላል?",
+    "chunks": [4534],
+    "page_id": 10384,
+    "answers": ["ለሞት ሊያጋልጥ ይችላል", "ሞት"],
+    "id": 89
+  }, 
+
+   {
+    "category": "biology",
+    "question": "ሽንትን ከደም በማጣራት የሚሰራው ምን ክፍል ነው?",
+    "chunks": [4543],
+    "page_id": 10416,
+    "answers": ["ሽንትን ከደም በማጣራት የሚሰራው ኩላሊት ነው","ኩላሊት"],
+    "id": 90
+  },
+
+
+  {
+    "category": "language",
+    "question": "2015 የዉ ቋንቋ ተጠቃሚዎች ቁጥር ምን ነበር?",
+    "chunks": [4545],
+    "page_id": 10424,
+    "answers": ["80.7 ሚሊዮን"],
+    "id": 91
+  },
+  
+   {
+    "category": "beverage",
+    "question": "ኮካ-ኮላ የተጀመረው መቼ ነበር?",
+    "chunks": [4551],
+    "page_id": 10433,
+    "answers": ["1878 ዓ.ም."],
+    "id": 92
+  },
+
+  {
+    "category": "beverage",
+    "question": "በዓለም ዙሪያ ኮካ-ኮላ በ1 ሴኮንድ ስንት ለሥላሣ ይጠጣል?",
+    "chunks": [4552],
+    "page_id": 10433,
+    "answers": ["10,450 ለሥላሣ", "10,450"],
+    "id": 93
+  },
+
+  {
+    "category": "sport",
+    "question": "እግር ኳስ በአንድ ወገን ስንት ተጫዋቾች አሉ?",
+    "chunks": [4553],
+    "page_id": 10434,
+    "answers": ["10 ተጫዋቾችና 1 ጎለኛ", "11"],
+    "id": 94
+  },
+
+  {
+    "category": "sport",
+    "question": "እግር ኳስ ተጫዋቾች ኳሷን በእጅ መንካት ይፈቀድላቸዋል?",
+    "chunks": [4553],
+    "page_id": 10434,
+    "answers": ["አይፈቀድም", "አይቻልም", "አይ"],
+    "id": 95
+  },
+
+  {
+    "category": "cities",
+    "question": "ጉልጉላ የት ነው?",
+    "chunks": [4562],
+    "page_id": 10442,
+    "answers": ["በደቡብ ኢትዮጵያ ወላይታ ዞን", "ወላይታ ዞን", "ወላይታ"],
+    "id": 96
+  },
+
+  {
+    "category": "cities",
+    "question": "ጉልጉላ ከባህር ወለል በላይ ምን ከፍታ አለው?",
+    "chunks": [4562],
+    "page_id": 10442,
+    "answers": ["1812 ሜትር"],
+    "id": 97
+  },
+
+  {
+    "category": "cities",
+    "question": "ጉልጉላ በካርታ ላይ የት ይገኛል?",
+    "chunks": [4562],
+    "page_id": 10442,
+    "answers": ["6°50' ሰሜን, 37°47' ምስራቅ"],
+    "id": 98
+  },
+
+   {
+    "category": "religion",
+    "question": "ሰይጣን በዕብራይስጥ ምን ይባላል?",
+    "chunks": [4564],
+    "page_id": 10443,
+    "answers": ["አዛዝኤል"],
+    "id": 99
+  }, 
+
+  
+  {
+    "category": "places",
+    "question": "ኮኝስኮቮላ ከተማ በፖላንድ የት አካባቢ ይገኛል?",
+    "chunks": [4571, 4572],
+    "page_id": 10451,
+    "answers": ["ደቡባዊ ምስራቅ ፖላንድ ላይ በኩሩፍካ ወንዝ", "በኩሩፍካ ወንዝ","ደቡባዊ ምስራቅ ፖላንድ"]
+    , "id": 100
+  }, 
+
+  {
+    "category": "people",
+    "question": "ባራክ ኦባማ የት የት ክልል ተወለዱ?",
+    "chunks": [4574],
+    "page_id": 10457,
+    "answers": ["ሃዋይ አስቴት"], 
+    "id": 101
+  },
+
+  {
+    "category": "people",
+    "question": "ባራክ ኦባማ እንደ አዉሮፓዊያን አቆጣጠር የአሜሪካ ፕሬዚዳንት በስንት ዐመተ ምህረት ተሾሙ?",
+    "chunks": [4574],
+    "page_id": 10457,
+    "answers": ["2009", "በ2009"], 
+    "id": 102
+  }  
+
+
+
+]
